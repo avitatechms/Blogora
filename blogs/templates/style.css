@@ -1,0 +1,163 @@
+
+:root {
+    --navy: #111827;
+    --gold: #eabf69;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.navbar {
+    background: var(--navy);
+    padding: 14px 0;
+    width: 100%;
+}
+
+.navbar .container-fluid {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Logo */
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white !important;
+    font-size: 24px;
+    font-weight: 800;
+    white-space: nowrap;
+    margin: 0;
+}
+
+.brand-icon {
+    width: 39px;
+    height: 39px;
+    border-radius: 11px;
+    background: var(--gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--navy);
+    font-size: 22px;
+}
+
+.brand-highlight {
+    color: var(--gold);
+}
+
+/* Navigation */
+
+.navbar-nav {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 5px;
+}
+
+.navbar-nav .nav-link {
+    color: #c2c9d4;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 12px;
+    white-space: nowrap;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: var(--gold);
+}
+
+/* Right section */
+
+.navbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+/* Search */
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background: #202a3a;
+    border: 1px solid #344052;
+    border-radius: 10px;
+    padding: 4px 10px;
+    width: 180px;
+}
+
+.search-box input {
+    width: 100%;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+    font-size: 13px;
+}
+
+.search-box button {
+    background: none;
+    border: none;
+    color: var(--gold);
+    cursor: pointer;
+}
+
+/* Button */
+
+.write-btn {
+    background: var(--gold);
+    color: #171d28;
+    border: none;
+    border-radius: 9px;
+    padding: 11px 15px;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+/* Responsive */
+
+@media (max-width: 991px) {
+    .navbar .container-fluid {
+        gap: 12px;
+        overflow-x: auto;
+    }
+
+    .navbar-nav .nav-link {
+        padding: 10px 7px;
+        font-size: 12px;
+    }
+
+    .navbar-brand {
+        font-size: 19px;
+    }
+
+    .brand-icon {
+        width: 32px;
+        height: 32px;
+        font-size: 18px;
+    }
+
+    .search-box {
+        width: 140px;
+    }
+
+    .write-btn {
+        padding: 10px;
+        font-size: 12px;
+    }
+}

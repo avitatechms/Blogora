@@ -1,0 +1,74 @@
+<div class="col-lg-4 col-md-6">
+  <div class="blog-card">
+    <!-- Blog Image -->
+    <div class="blog-card-image">
+      <img src="{{ blog.image }}" alt="{{ blog.category }}" />
+
+      <span class="blog-category"> {{ blog.category }} </span>
+    </div>
+
+    <!-- Blog Details -->
+    <div class="blog-card-body">
+      <div class="blog-meta">
+        <span>{{ blog.date|date:"F d, Y" }}</span>
+
+        <span>{{ blog.read_time }} min read</span>
+      </div>
+
+      <h3>{{ blog.title }}</h3>
+
+      <p>{{ blog.description }}</p>
+
+      <!-- Author -->
+      <div class="blog-card-footer">
+        <div class="blog-author">
+          <img src="{{ blog.author_image }}" alt="{{ blog.author }}" />
+
+          <span>{{ blog.author }}</span>
+        </div>
+
+        {% comment %}
+        <a href="{% url 'blog_detail' blog.url %}" class="read-link">
+          Read More →
+        </a>
+        {% endcomment %}
+        <a href="#" class="read-link"> Read More → </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% comment %}
+<div class="col-lg-4 col-md-6">
+  <div class="blog-card">
+    <!-- Blog Image -->
+    <div class="blog-card-image">
+      <img src="{{ image }}" alt="{{ category }}" />
+
+      <span class="blog-category"> {{ category }} </span>
+    </div>
+
+    <!-- Blog Details -->
+    <div class="blog-card-body">
+      <div class="blog-meta">
+        <span>{{ date }}</span>
+        <span>{{ read_time }} min read</span>
+      </div>
+
+      <h3>{{ title }}</h3>
+
+      <p>{{ description }}</p>
+
+      <!-- Author -->
+      <div class="blog-card-footer">
+        <div class="blog-author">
+          <img src="{{ author_image }}" alt="{{ author }}" />
+          <span>{{ author }}</span>
+        </div>
+
+        <a href="{{ url }}" class="read-link"> Read More → </a>
+      </div>
+    </div>
+  </div>
+</div>
+{% endcomment %}

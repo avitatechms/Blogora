@@ -1,0 +1,12 @@
+
+{% extends "base.html" %}
+
+{% block title %}Home | Blogora{% endblock %}
+
+{% comment %} base.html {% endcomment %}
+{% block content %}
+
+    {% include "components/carousel.html" %}
+
+    {% include "components/blog_card_code.html" %}
+{% endblock %}

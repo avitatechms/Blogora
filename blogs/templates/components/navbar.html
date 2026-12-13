@@ -1,0 +1,74 @@
+
+{% load static %}
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+
+        <!-- Brand -->
+        <a class="navbar-brand" href="/">
+            <img
+                src="https://appsumo2-cdn.appsumo.com/media/users/avatars/Zenfinity-Logo-2024-Gold-Circle.png"
+                alt="Logo"
+                width="40"
+                height="30"
+            />
+
+            <span>Blog<span class="brand-highlight">ora</span></span>
+        </a>
+
+        <!-- Mobile Toggle -->
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavbar"
+        >
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navigation -->
+        <div class="collapse navbar-collapse" id="mainNavbar">
+
+            <ul class="navbar-nav mx-auto mb-3 mb-lg-0">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="/">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="/explore/">Explore</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="/contact/">Categories</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="/services/">Trending</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="/about/">About</a>
+                </li>
+
+            </ul>
+
+            <div class="d-flex flex-column flex-lg-row gap-3">
+
+                <form class="search-box">
+                    <input
+                        type="search"
+                        placeholder="Search stories..."
+                    />
+                    <button type="submit">&#8981;</button>
+                </form>
+
+                <button class="write-btn">
+                    + Start Writing
+                </button>
+
+            </div>
+
+        </div>
+    </div>
+</nav>

@@ -1,0 +1,98 @@
+[
+{
+  "model": "blogs.blog",
+  "pk": 1,
+  "fields": {
+    "title": "The Future of Technology and Innovation",
+    "category": "Technology",
+    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800&utm_source=chatgpt.com",
+    "description": "Explore how modern technology and innovation are transforming our everyday lives.",
+    "author": "John Smith",
+    "author_image": "https://i.pravatar.cc/100?img=12",
+    "date": "2026-12-11",
+    "read_time": 8,
+    "url": "-",
+    "created_at": "2026-12-11T14:55:59.796Z"
+  }
+},
+{
+  "model": "blogs.blog",
+  "pk": 2,
+  "fields": {
+    "title": "Smart Strategies to Build Your Career",
+    "category": "Business",
+    "image": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800",
+    "description": "Discover amazing destinations and get inspired for your next adventure.",
+    "author": "David Miller",
+    "author_image": "https://i.pravatar.cc/100?img=14",
+    "date": "2026-12-11",
+    "read_time": 10,
+    "url": "a",
+    "created_at": "2026-12-11T16:59:00.439Z"
+  }
+},
+{
+  "model": "blogs.blog",
+  "pk": 3,
+  "fields": {
+    "title": "Beautiful Destinations Around the World",
+    "category": "Travel",
+    "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=800",
+    "description": "Learn practical strategies to improve your professional skills and grow your career",
+    "author": "Sarah Wilson",
+    "author_image": "https://i.pravatar.cc/100?img=13",
+    "date": "2026-12-11",
+    "read_time": 12,
+    "url": "b",
+    "created_at": "2026-12-11T17:03:17.532Z"
+  }
+},
+{
+  "model": "blogs.blog",
+  "pk": 4,
+  "fields": {
+    "title": "Simple Habits for a Better Lifestyle",
+    "category": "Lifestyle",
+    "image": "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=800",
+    "description": "Small daily habits can help you create a healthier lifestyle.",
+    "author": "Emma Brown",
+    "author_image": "https://i.pravatar.cc/100?img=15",
+    "date": "2026-12-11",
+    "read_time": 14,
+    "url": "c",
+    "created_at": "2026-12-11T17:05:01.378Z"
+  }
+},
+{
+  "model": "blogs.blog",
+  "pk": 5,
+  "fields": {
+    "title": "Learn Programming From Scratch",
+    "category": "Programming",
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800",
+    "description": "Start your coding journey with useful tips and practical examples.",
+    "author": "Michael Lee",
+    "author_image": "https://i.pravatar.cc/100?img=16",
+    "date": "2026-12-11",
+    "read_time": 5,
+    "url": "d",
+    "created_at": "2026-12-11T17:06:33.978Z"
+  }
+},
+{
+  "model": "blogs.blog",
+  "pk": 6,
+  "fields": {
+    "title": "Why Continuous Learning Matters",
+    "category": "Education",
+    "image": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=800",
+    "description": "Discover why continuous learning is important for development.",
+    "author": "Olivia Taylor",
+    "author_image": "https://i.pravatar.cc/100?img=17",
+    "date": "2026-12-11",
+    "read_time": 20,
+    "url": "e",
+    "created_at": "2026-12-11T17:08:03.958Z"
+  }
+}
+]
