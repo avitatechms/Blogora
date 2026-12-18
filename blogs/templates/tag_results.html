@@ -1,0 +1,150 @@
+{% extends "base.html" %}
+
+{% block title %} {{ tag }} | Blogora {% endblock %}
+
+{% block content %}
+
+<section class="tag-archive-page">
+    <div class="container">
+
+        <header class="tag-archive-header">
+            <span class="archive-eyebrow">BLOGORA • WRITING ARCHIVE</span>
+
+            <h1>Stories, lessons, and ideas</h1>
+
+            <p>
+                Explore articles, insights and practical knowledge
+                related to {{ tag }}.
+            </p>
+        </header>
+
+        <div class="tag-article-grid">
+
+            {% for blog in blogs %}
+
+                <article class="tag-article-card">
+
+                    <a href="{% url 'blog_detail' blog.slug %}"
+                       class="tag-card-image">
+                        <img src="{{ blog.image }}" alt="{{ blog.title }}">
+                    </a>
+
+                    <div class="tag-card-content">
+
+                        <div class="tag-card-meta">
+                            <span>{{ blog.date|date:"M d, Y" }}</span>
+                            <span>•</span>
+                            <span>{{ blog.read_time }} min read</span>
+                        </div>
+
+                        <h2>
+                            <a href="{% url 'blog_detail' blog.slug %}">
+                                {{ blog.title }}
+                            </a>
+                        </h2>
+
+                        <p class="tag-card-description">
+                            {{ blog.description|truncatewords:25 }}
+                        </p>
+
+                        <div class="tag-card-labels">
+                            <span>{{ blog.category }}</span>
+                            <span>{{ tag }}</span>
+                        </div>
+
+                    </div>
+
+                    <div class="tag-card-footer">
+                        <a href="{% url 'blog_detail' blog.slug %}">
+                            READ POST
+                        </a>
+
+                        <span> {{ blog.category|upper }} </span>
+                    </div>
+
+                </article>
+
+            {% empty %}
+
+                <div class="tag-no-results">
+                    <h2>No articles found</h2>
+                    <p>There are no published articles with this tag yet.</p>
+                    <a href="{% url 'explore' %}">Explore all articles</a>
+                </div>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+</section>
+{% endblock %}
+{% comment %}
+inherit of blog_card.html method
+
+=============================================================================================
+=============================================================================================
+
+
+{% extends "base.html" %}
+
+{% block title %}{{ tag }} | Blogora{% endblock %}
+
+{% block content %}
+
+<section class="tag-archive-page">
+
+    <div class="container">
+
+        <header class="tag-archive-header">
+
+            <span class="archive-eyebrow">
+                BLOGORA • WRITING ARCHIVE
+            </span>
+
+            <h1>Stories, lessons, and ideas</h1>
+
+            <p>
+                Explore articles, insights and practical knowledge
+                related to {{ tag }}.
+            </p>
+
+        </header>
+
+        <div class="row g-4">
+
+            {% for blog in blogs %}
+
+                {% include "components/blog_card.html" with blog=blog %}
+
+            {% empty %}
+
+                <div class="col-12">
+
+                    <div class="tag-no-results">
+
+                        <h2>No articles found</h2>
+
+                        <p>
+                            There are no published articles
+                            with this tag yet.
+                        </p>
+
+                        <a href="{% url 'explore' %}">
+                            Explore all articles
+                        </a>
+
+                    </div>
+
+                </div>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}
+ {% endcomment %}

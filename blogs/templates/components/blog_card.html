@@ -27,12 +27,15 @@
           <span>{{ blog.author }}</span>
         </div>
 
-        {% comment %}
-        <a href="{% url 'blog_detail' blog.url %}" class="read-link">
+       <a href="{% url 'blog_detail' blog.slug %}" class="read-link">
+        Read More →
+      </a>
+        {% comment %} <a href="{% url 'blog_detail' blog.url %}" class="read-link">
           Read More →
         </a>
         {% endcomment %}
-        <a href="#" class="read-link"> Read More → </a>
+
+        {% comment %} <a href="#" class="read-link"> Read More → </a> {% endcomment %}
       </div>
     </div>
   </div>

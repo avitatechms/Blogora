@@ -19,19 +19,21 @@
       rel="stylesheet"
     />
 
+    <!--Font Awesome's icon library -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
     <!-- Django Static CSS -->
     <link rel="stylesheet" href="{% static 'blogs/style.css' %}" />
-    
   </head>
 
   <body>
     {% include "components/navbar.html" %}
 
-     <!-- Main Content -->
-    {% block content %}
-    {% endblock %}
-
-    {% comment %} footer {% endcomment %}
+    <!-- Main Content -->
+    {% block content %} {% endblock %} {% comment %} footer {% endcomment %}
 
     <!-- ================= FOOTER ================= -->
 
@@ -41,11 +43,10 @@
   </body>
 </html>
 
-
-
-{% comment %} ==========================================================================================================
-========================================================================================================== {% endcomment %}
-{% comment %} <!doctype html>
+{% comment %}
+==========================================================================================================
+==========================================================================================================
+{% endcomment %} {% comment %} <!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />

@@ -1,9 +1,82 @@
+
 {% extends "base.html" %}
 
 {% block title %}Explore Blogs | Blogora{% endblock %}
 
- <!-- Main Content -->
-    {% block content %}
-    <h1>Explore Blogs</h1>
-    <p>Discover a variety of blogs and articles here.</p>
-    {% endblock %}
+{% block content %}
+
+<section class="blog-section">
+
+    <div class="container">
+
+        <div class="blog-section-heading">
+            <div>
+                <span class="section-label">THE BLOG COLLECTION</span>
+                <h2>Find Your Next <span>Interesting Read</span></h2>
+                <p>From technology and business to lifestyle and travel, discover fresh perspectives, practical knowledge and ideas worth exploring.</p>
+            </div>
+        </div>
+
+         <!-- Category Filter Buttons -->
+        <div class="category-filters">
+
+            <a href="{% url 'explore' %}"
+               class="category-btn {% if not selected_category %}active{% endif %}">
+                All Articles
+            </a>
+
+            <a href="{% url 'explore' %}?category=Programming"
+               class="category-btn {% if selected_category == 'Programming' %}active{% endif %}">
+                Programming
+            </a>
+
+            <a href="{% url 'explore' %}?category=Technology"
+               class="category-btn {% if selected_category == 'Technology' %}active{% endif %}">
+                Technology
+            </a>
+
+            <a href="{% url 'explore' %}?category=Business"
+               class="category-btn {% if selected_category == 'Business' %}active{% endif %}">
+                Business
+            </a>
+
+            <a href="{% url 'explore' %}?category=Travel"
+               class="category-btn {% if selected_category == 'Travel' %}active{% endif %}">
+                Travel
+            </a>
+
+            <a href="{% url 'explore' %}?category=Lifestyle"
+               class="category-btn {% if selected_category == 'Lifestyle' %}active{% endif %}">
+                Lifestyle
+            </a>
+
+            <a href="{% url 'explore' %}?category=Education"
+               class="category-btn {% if selected_category == 'Education' %}active{% endif %}">
+                Education
+            </a>
+
+        </div>
+
+        <div class="row g-4">
+
+            {% for blog in blogs %}
+
+                {% include "components/blog_card.html" with blog=blog %}
+                    <!--The first blog is the variable name expected by blog_card.html.
+                    The second blog is the current article from your loop.-->
+
+            {% empty %}
+
+                <div class="col-12 text-center">
+                    <p>No published articles are available yet.</p>
+                </div>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}
